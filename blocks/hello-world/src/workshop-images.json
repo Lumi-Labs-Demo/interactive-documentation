@@ -1,0 +1,78 @@
+[
+  {
+    "src": "./workshop/01.gif",
+    "alt": "Opening Terminal on macOS."
+  },
+  {
+    "src": "./workshop/02.png",
+    "alt": "Use the Copy button in the top-right of code blocks."
+  },
+  {
+    "src": "./workshop/03.gif",
+    "alt": "Install Xcode Command Line Tools from Terminal."
+  },
+  {
+    "src": "./workshop/04.gif",
+    "alt": "Install Homebrew by pasting the install command into Terminal."
+  },
+  {
+    "src": "./workshop/05.png",
+    "alt": "Run the Homebrew “Next steps” PATH commands."
+  },
+  {
+    "src": "./workshop/06.gif",
+    "alt": "Install Node.js with Homebrew."
+  },
+  {
+    "src": "./workshop/07.gif",
+    "alt": "Request Claude Chat + Code Access through /opal."
+  },
+  {
+    "src": "./workshop/08.png",
+    "alt": "If prompted, add ~/.local/bin to your PATH."
+  },
+  {
+    "src": "./workshop/09.png",
+    "alt": "Successful Node.js check in Terminal."
+  },
+  {
+    "src": "./workshop/10.png",
+    "alt": "Successful Claude Code check in Terminal."
+  },
+  {
+    "src": "./workshop/11.png",
+    "alt": "Successful Notion CLI installation."
+  },
+  {
+    "src": "./workshop/12.png",
+    "alt": "Worker scaffolded successfully."
+  },
+  {
+    "src": "./workshop/13.png",
+    "alt": "Authorize Notion with the verification code from Terminal."
+  },
+  {
+    "src": "./workshop/14.png",
+    "alt": "Worker created confirmation in Terminal."
+  },
+  {
+    "src": "./workshop/15.png",
+    "alt": "Confirm Terminal is inside the my-rss-worker folder."
+  },
+  {
+    "src": "./workshop/16.png",
+    "alt": "Trust the my-rss-worker folder in Claude Code."
+  },
+  {
+    "src": "./workshop/17.png",
+    "alt": "Claude Code writing code and running commands for the Worker."
+  },
+  {
+    "src": "./workshop/18.png",
+    "alt": "Look for the generated TechCrunch database in Private."
+  },
+  {
+    "src": "./workshop/19.png",
+    "alt": "Open ~/my-rss-worker in Finder to inspect generated code."
+  }
+]
